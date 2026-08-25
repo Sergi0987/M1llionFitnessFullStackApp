@@ -11,6 +11,9 @@ node_modules/
 .env.*
 !.env.example
 
+# Vite writes local-only files ending in .local (for example .env.local).
+*.local
+
 # Build output. Vercel and Railway build this themselves on deploy.
 dist/
 build/
@@ -43,4 +46,4 @@ pnpm-debug.log*
 .DS_Store
 .vscode/
 .idea/
-*.swp
+*.sw?
