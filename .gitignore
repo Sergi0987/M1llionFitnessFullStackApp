@@ -23,7 +23,7 @@ build/
 # NOTE: server/prisma/migrations/ is NOT ignored. Migrations must be committed
 # so the production database can replay the same schema history.
 .prisma/
-server/prisma/generated/
+server/generated/
 
 # Local SQLite files, if one is ever used for a quick test.
 *.db
